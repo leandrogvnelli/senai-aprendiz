@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#0f357b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>Oportunidades de aprendizagem</title>
+  <rect x="7" y="19" width="50" height="37" rx="5"/>
+  <path d="M22 19v-7a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v7M7 29c13 12 37 12 50 0"/>
+  <path d="M27 37v5h10v-5"/>
+</svg>

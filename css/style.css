@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: #0f357b;
+    border-bottom: 5px solid #0f357b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-mid {
+    display: flex;
+    margin-top: 5vh;
+    background-color: white;
+    font-size: 23px;
+    align-items: center;
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+.nav-bar {
+    display: flex;
+    background-color: #e0e1e3;
+    font-size: 20px;
+    padding: 0% 2% 0% 2%;
+    width: 100%;
+}
+
+.left {
+    display: flex;
+    width: 50%;
+    justify-content: left;
+}
+
+.right {
+    display: flex;
+    width: 50%;
+    justify-content: right;
+    gap: 1%;
+}
+
+.left a {
+    text-decoration: none;
+    padding: 2%;
+    color: black;
+}
+
+.left a:hover {
+    color: white;
+    background-color: #0f357b;
+}
+
+.left .clicado {
+    background-color: #0f357b;
+    color: white;
+}
+
+.left:has(a:hover) .clicado:not(:hover) {
+    color: black;
+    background-color: #e0e1e3;
+}
+
+.right a {
+    text-decoration: none;
+    padding-top: 2%;
+    padding-left: 3%;
+    padding-right: 3%;
+    color: black;
+    background-color: #0f357b;
+    margin-bottom: 0.3%;
+    color: white;
+    border-radius: 10px;
+    transition: background-color 0.2s;
+}
+
+.right a:hover {
+    background-color: #0a2558;
+}
+
+.right .laranja {
+    background-color: #ea4300;
+}
+
+.right .laranja:hover {
+    background-color: #bd3600;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* main */
+
+main {
+    display: flex;
+    flex-direction: column;
+    margin: 2%;
+    flex: 1;
+}
+
+.headline {
+    display: flex;
+    width: 100%;
+    background-color: #0f357b;
+}
+
+.headline-text {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    color: white;
+    padding: 3%;
+    gap: 4vh;
+    justify-content: center;
+}
+
+.botao {
+    text-decoration: none;
+    padding: 2% 4% 2% 4%;
+    width: 57%;
+    color: black;
+    background-color: #ea4300;
+    margin-bottom: 0.3%;
+    color: white;
+    font-size: 35px;
+    border-radius: 6px;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+.botao:hover {
+    background-color: #bd3600;
+}
+
+.como-funciona {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+    padding-top: 2%;
+    border-top: 8px solid #ea4300;
+    gap: 1vh;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 2%;
+    gap: 2%;
+}
+
+.card {
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.348);
+    padding: 2%;
+    border-top: 8px solid #0f357b;
+}
+
+.icone {
+    width: 20%;
+    padding: 12px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.empresas {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+}
+
+.empresas-logo {
+    display: flex;
+    margin-top: 2%;
+}
+
+.empresas-logo img {
+    width: 360px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.empresas-logo {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 2%;
+}
+
+.faixa-logos {
+    display: flex;
+    width: max-content;
+    animation: passar-logos 35s linear infinite;
+}
+
+.grupo-logos {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+
+    gap: 40px;
+    padding-right: 40px;
+
+    /* cada grupo cobre pelo menos a largura da tela */
+    min-width: 100vw;
+    justify-content: space-around;
+}
+
+.grupo-logos img {
+    width: 360px;
+    height: 200px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@keyframes passar-logos {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.cadastrar-empresa {
+    display: flex;
+    width: 100%;
+    padding: 2%;
+    background-color: #e0e1e3;
+    margin-top: 2%;
+    margin-bottom: 1%;
+}
+
+footer {
+    display: flex;
+    width: 100%;
+    background-color: #0f357b;
+    align-items: center;
+    justify-content: center;
+    border-top: 6px solid #ea4300;
+    
+}
+
+#como-funciona {
+    scroll-margin-top: 20vh;
+}

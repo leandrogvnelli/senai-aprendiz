@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Aprendizagem - SENAI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body id="inicio">
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+        <div class="nav-bar">
+            <div class="left">
+                <a href="index.html#inicio">Início</a>
+                <a href="index.html#como-funciona">Como funciona</a>
+                <a href="index.html#empresas">Empresa parceiras</a>
+            </div>
+            <div class="right">
+                <a href="#">Entrar</a>
+                <a href="#" class="laranja">Criar conta</a>
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin: 0%;">
+        <div class="login-cadastrar">
+
+            <div class="entrar">
+                <h2 id="titulo-formulario">
+                    Entrar no portal
+                </h2>
+
+                
+                <form id="form-login" action="" method="post" data-titulo="Entrar no portal">
+                    <label for="usuario">Usuário</label>
+                    <input type="text" name="usuario" id="usuario">
+
+                    <label for="senha-login">Senha</label>
+                    <input type="password" name="senha" id="senha-login">
+
+                    <button type="submit">Entrar</button>
+                </form>
+
+            
+                <form id="form-aluno" action="" method="post" data-titulo="Criar conta de aluno"
+                    hidden>
+                    <label for="nome-aluno">Nome</label>
+                    <input type="text" name="nome" id="nome-aluno">
+
+                    <label for="email-aluno">Email</label>
+                    <input type="email" name="email" id="email-aluno">
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" name="telefone" id="telefone">
+
+                    <label for="senha-aluno">Senha</label>
+                    <input type="password" name="senha" id="senha-aluno">
+
+                    <button type="submit">Cadastrar</button>
+                </form>
+
+
+                <form id="form-empresa" action="" method="post" data-titulo="Cadastrar empresa"
+                    hidden>
+                    <label for="razao-social">Razão social</label>
+                    <input type="text" name="razao_social" id="razao-social">
+
+                    <label for="cnpj">CNPJ</label>
+                    <input type="text" name="cnpj" id="cnpj">
+
+                    <label for="email-empresa">Email da empresa</label>
+                    <input type="email" name="email" id="email-empresa">
+
+                    <label for="senha-empresa">Senha</label>
+                    <input type="password" name="senha" id="senha-empresa">
+
+                    <button type="submit" style="width: 100%;">Cadastrar empresa</button>
+                </form>
+            </div>
+
+            <div class="mascara">
+                <p id="texto-mascara">Ainda não tem uma conta?</p>
+
+                <button type="button" class="conta" data-formulario="form-aluno">
+                    Criar conta de aluno
+                </button>
+
+                <button type="button" class="conta" data-formulario="form-empresa">
+                    Cadastrar empresa
+                </button>
+
+                <button type="button" class="conta" data-formulario="form-login" hidden>
+                    Voltar para entrar
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+
+</html>

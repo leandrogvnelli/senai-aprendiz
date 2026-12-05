@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#0f357b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cadastro de aluno</title>
+  <circle cx="26" cy="18" r="10"/>
+  <path d="M35 53H7v-4c0-11 8-18 19-18 5 0 9 1 12 4"/>
+  <path d="M48 35v22M37 46h22"/>
+</svg>
