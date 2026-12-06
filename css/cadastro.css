@@ -1,0 +1,155 @@
+.cadastro{
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+.cadastro h2{
+    color: rgb(16,54,119);
+    font-size: 36px;
+    margin-bottom: 2%;
+}
+
+.form legend{
+    color: rgb(29, 84, 149);
+    margin-left: 2%;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.campo{
+    margin-left: 2%;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+}
+
+.label-nome{
+    margin-bottom: 1%;
+}
+
+.input-nome{
+    width: 90% !important;
+    padding: 0.9%;
+    margin-bottom: 1%;
+    border-radius: 5px;
+    border: 1px solid #a09d9d;
+
+}
+
+.campo label {
+    margin-bottom: 1%;
+}
+
+.campo input{
+    padding: 1.2%;
+    margin-bottom: 1%;
+    border-radius: 5px;
+    border: 1px solid #a09d9d;
+}
+
+.dupla-input {
+    display: flex;
+    gap: 13.5%;
+}
+
+.dupla-input input {
+    display: flex;
+    width: 269px;
+    padding: 3%;
+}
+
+.campo select{
+    padding: 1%;
+    width: 37%;
+    margin-bottom: 2%;
+    border-radius: 5px;
+    border: 1px solid #a09d9d;
+    cursor: pointer;
+}
+
+.btn-salvar button{
+    margin-left: 2%;
+    padding: 1.5%;
+    width: 20%;
+    background-color: #ea4300;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 2%;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.form fieldset{
+    border-radius: 5px;
+    border: 1px solid #a09d9d;
+    padding: 30px 20px 20px 20px;
+    margin: 20px;
+}
+
+.alterar {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    margin-top: 2%;
+}
+
+.alterar legend{
+    color: rgb(29, 84, 149);
+    margin-left: 2%;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.camposenha{
+    margin-left: 2%;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+}
+
+.camposenha label {
+    margin-bottom: 1%;
+}
+
+.camposenha input {
+    padding: 1.2%;
+    margin-bottom: 1%;
+    border-radius: 5px;
+    border: 1px solid #a09d9d;
+}
+
+.dupla-senha{
+    display: flex;
+    gap: 13.5%;
+}
+
+.dupla-senha input{
+    display: flex;
+    width: 300px;
+    padding: 3%;
+}
+
+.btn-senha button{
+    margin-left: 2%;
+    padding: 1.5%;
+    width: 20%;
+    background-color: #0f357b;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 2%;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 2%;
+}
+
+.alterar fieldset{
+    border-radius: 5px;
+    border: 1px solid #a09d9d;
+    padding: 30px 20px 20px 20px;
+    margin: 20px;
+}

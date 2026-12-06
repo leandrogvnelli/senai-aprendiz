@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Aprendizagem - SENAI</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+</head>
+
+<body id="inicio">
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+        <div class="nav-bar">
+            <div class="left">
+                <a href="#" class="clicado">Cursos</a>
+                <a href="#">Cursos salvos</a>
+                <a href="#">Meus dados</a>
+            </div>
+            <div class="right">
+                <a href="login.html" class="nada">Gustavo</a>
+                <a href="login.html?tipo=aluno">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="cadastro">
+            <h2>Meus dados</h2>
+                <div class="form">
+                    <form action="">
+                        <fieldset>
+                            <legend>Dados pessoais</legend>
+                            <div class="campo">
+                                <label for="nome" class="label-nome">Nome completo</label>
+                                <input type="text" name="nome" required class="input-nome">
+                            </div>
+                            <div class="dupla-input">
+                                <div class="campo">
+                                    <label for="email">Email</label>
+                                    <input type="email" name="email" required>
+                                </div>
+
+                                <div class="campo">
+                                    <label for="telefone">Telefone (opcional)</label>
+                                    <input type="tel" name="telefone" required>
+                                </div>
+                            </div>
+                            
+                            <div class="campo">
+                                <label for="unidade">Unidade</label>
+                                <select name="unidade">
+                                    <option value="senai linhares">SENAI Linhares</option>
+                                    <option value="senai aracruz">SENAI Aracruz</option>
+                                    <option value="senai vitoria">SENAI Vitória</option>
+                                    <option value="senai serra">SENAI Serra</option>
+                                </select>
+                            </div>
+                            <div class="btn-salvar">
+                                <button type="submit">Salvar alterações</button>
+                            </div>
+                        </fieldset>
+                    </form>
+                </div>
+        </div>
+
+        <div class="alterar">
+            <form action="">
+                <fieldset>
+                    <legend>Alterar senha</legend>
+                    <div class="dupla-senha">
+                        <div class="camposenha">
+                            <label for="senha">Senha atual</label>
+                            <input type="password" name="senha" required>
+                        </div>
+                        
+                        <div class="camposenha">
+                            <label for="alterada">Nova senha</label>
+                            <input type="password" name="nova" required>
+                        </div>
+                    </div>
+                    
+                    <div class="btn-senha">
+                        <button type="submit">Alterar senha</button>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+
+
+    <footer>
+        <img src="assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>
