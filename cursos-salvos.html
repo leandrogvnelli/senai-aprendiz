@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Aprendizagem - SENAI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cursos-salvos.css">
+</head>
+
+<body id="inicio">
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+        <div class="nav-bar">
+            <div class="left">
+                <a href="#" class="clicado">Cursos</a>
+                <a href="#">Cursos salvos</a>
+                <a href="#">Meus dados</a>
+            </div>
+            <div class="right">
+                <a href="login.html" class="nada">Davi</a>
+                <a href="login.html?tipo=aluno">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="cursos-salvos">
+        <p class="caminho">
+            <a href="index.html">Início</a> &gt; Curso salvos
+        </p>
+
+        <h1>Cursos salvos</h1>
+        <p class="descricao">Guarde os cursos que você quer consultar depois.</p>
+
+        <div class="tabela-container">
+            <table aria-label="Cursos salvos">
+                <thead>
+                    <tr>
+                        <th scope="col">Cursos</th>
+                        <th scope="col">Unidade / turno</th>
+                        <th scope="col">Situação</th>
+                        <th scope="col">Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Desenvolvimento de sistemas</td>
+                        <td>Linhares - Tarde</td>
+                        <td><span class="situacao">Inscrições abertas</span></td>
+                        <td>
+                            <div class="acoes">
+                                <a href="#">Ver curso</a>
+                                <span>|</span>
+                                <button type="button">Remover</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="aviso">
+            Salvar um curso não faz sua inscrição. Para participar do processo seletivo, abra o curso e acesse o site
+            oficial do SENAI.
+        </p>
+
+        <a href="#" class="voltar">← Ver todos os cursos.</a>
+
+    </main>
+
+
+    <footer>
+        <img src="assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>
