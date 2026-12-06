@@ -1,0 +1,97 @@
+.cursos-salvos {
+    margin: 2% 7%;
+    color: #222;
+}
+
+.caminho {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 22px;
+}
+
+.caminho a {
+    color: #555;
+    text-decoration: none;
+}
+
+.cursos-salvos h1 {
+    font-size: 36px;
+    color: #0f357b;
+    margin-bottom: 14px;
+}
+
+.descricao {
+    font-size: 20px;
+    color: #444;
+    margin-bottom: 26px;
+}
+
+.tabela-container {
+    overflow-x: auto;
+}
+
+.cursos-salvos table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+.cursos-salvos th,
+.cursos-salvos td {
+    border: 1px solid #bfbfbf;
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 20px;
+}
+
+.cursos-salvos th {
+    background-color: #e0e1e3;
+}
+
+.situacao {
+    background-color: #7affb13b;
+    color: #34513d;
+    border: 1px solid #a6b5aa;
+    padding: 5px 9px;
+    font-size: 20px;
+}
+
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.acoes a {
+    color: #193b55;
+    
+}
+
+.acoes button {
+    background-color: transparent;
+    border: none;
+    color: #193b55;
+    font-size: 20px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.aviso {
+    background-color: #eff4f8;
+    border-left: 4px solid #0f357b;
+    padding: 14px 16px;
+    margin-top: 24px;
+}
+
+.voltar {
+    color: #193b55;
+    margin-top: 20px;
+    align-self: flex-start;
+    font-size: 20px;
+}
+
+.right .nada,
+.right .nada:hover {
+    background-color: transparent;
+    color: black;
+}
