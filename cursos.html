@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Aprendizagem - SENAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="inicio">
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+        <div class="nav-bar">
+            <div class="left">
+                <a href="#" class="clicado">Cursos</a>
+                <a href="#">Cursos salvos</a>
+                <a href="#">Meus dados</a>
+            </div>
+            <div class="right">
+                <a href="login.html" class="nada">Gustavo</a>
+                <a href="login.html?tipo=aluno">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="titulo">
+            <h1>Aprendizagem Industrial</h1>
+            <p>Conheça os cursos oferecidos em Linhares.</p>
+        </div>
+
+        <div class="buscar">
+            <fieldset>
+                <div class="campo">
+                    <label for="cursos">Nome do curso</label>
+                    <input type="text" name="cursos" required>
+                </div>
+                <div class="campo">
+                    <label for="area">Área</label>
+                    <select name="area" required>
+                        <option value="todas">Todas as áreas</option>
+                        <option value="tecnologia">Tecnologia</option>
+                        <option value="marcenaria">Marcenaria</option>
+                        <option value="logistica">Logística</option>
+                    </select>
+                </div>
+                
+                <div class="campo">
+                        <label for="turno">Turno</label>
+                    <select name="turno" required>
+                        <option value="matutino">Matutino</option>
+                        <option value="vespertino">Vespertino</option>
+                        <option value="noturno">Noturno</option>
+                    </select>
+                </div>
+                
+                <div class="btn-filtrar">
+                    <button type="submit">Filtrar</button>
+                </div>
+
+                <div class="limpar">
+                    <a href="">Limpar</a>
+                </div>
+            </fieldset>
+        </div>
+
+        <div class="lista-cursos">
+            <div class="curso">
+                <img src="assets/desenvolvimento.png" alt="">
+
+                <div class="info">
+                    <h2>Desenvolvimento de Sistemas</h2>
+                    <p>Aprenda a criar sites e programas e a organizar informações em banco de dados.</p>
+                    <p>Presencial | Tarde | Início previsto: 08/02/2027</p>
+
+                    <div class="acoes">
+                        <a href="" class="conhecer">Conhecer o curso</a>
+                        <a href="" class="salvar">Salvar curso</a>
+                        <span class="status">Inscrições abertas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="curso">
+                <img src="assets/desenvolvimento.png" alt="">
+
+                <div class="info">
+                    <h2>Eletricista Industrial</h2>
+                    <p>Aprenda a criar sites e programas e a organizar informações em banco de dados.</p>
+                    <p>Presencial | Tarde | Início previsto: 08/02/2027</p>
+
+                    <div class="acoes">
+                        <a href="" class="conhecer">Conhecer o curso</a>
+                        <a href="" class="salvar">Salvar curso</a>
+                        <span class="status">Inscrições abertas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+        <img src="assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>
