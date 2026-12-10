@@ -135,7 +135,8 @@ td a {
     color: #173b70;
 }
 
-.publicado {
+.publicado,
+.aberto {
     background-color: #e9f0e9;
     color: #466146;
     border: 1px solid #aabbaa;
