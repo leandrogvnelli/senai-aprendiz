@@ -127,7 +127,7 @@ footer {
 .titulo{
     display: flex;
     flex-direction: column;
-    margin-left: 10%;
+    margin-left: 5%;
 }
 .titulo h1{
     color: #0f357b;
@@ -136,28 +136,33 @@ footer {
 }
 
 .titulo p{
-    color: rgb(130, 127, 127);
-    font-size: 16px;
+    color: black;
+    font-size: 20px;
     margin-bottom: 2%;
 }
 
 .buscar{
-    margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+    width: 90%;
+    margin-right: 5%;
 }
 
 .buscar fieldset{
     display: flex;
     align-items: flex-end;
     gap: 2%;
-    width: 75%;
+    width: 100%;
     padding: 2%;
     background-color: #e9eaec;
     border: 1px solid rgb(168, 166, 166);
 }
 
 .buscar input, select{
-    padding: 4%;
+    padding: 2%;
     width: 100%;
+    font-size: 20px;
 }
 
 .campo {
@@ -177,7 +182,6 @@ footer {
     background-color: #0a2558;
     color: white;
     border: none;
-    border-radius: 10px;
     font-size: 16px;
     cursor: pointer;
 }
@@ -187,7 +191,7 @@ footer {
 }
 
 .lista-cursos{
-    margin: 3% 10%;
+    margin: 2% 5%;
 }
 .curso{
     display: flex;
@@ -205,7 +209,8 @@ footer {
 .info{
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 2vh;
+    font-size: 20px;
 }
 
 .info h2{
@@ -221,6 +226,12 @@ footer {
     border-radius: 4px;
 }
 
+.acoes {
+    display: flex;
+    gap: 4%;
+    align-items: center;
+}
+
 .salvar{
     color: #34495e;
 }
@@ -230,5 +241,5 @@ footer {
     color: #536653;
     border: 1px solid #aab9aa;
     padding: 6px 10px;
-    font-size: 14px;
+    font-size: 20px;
 }
