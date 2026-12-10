@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Aprendizagem - SENAI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/administracao.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+
+        <div class="nav-bar">
+            <div class="left">
+                <a href="#" class="clicado">Administração</a>
+                <a href="#">Ver Portal</a>
+            </div>
+
+            <div class="right">
+                <a href="login.html" class="nada" style="color: black; background-color: #e0e0e0;">Administrador
+                    SENAI</a>
+                <a href="login.html?tipo=aluno">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Administração do Portal</h1>
+        <div class="admin-navBar">
+            <a href="#" class="selecionado">Cursos</a>
+            <a href="#">Competências</a>
+            <a href="#">Ofertas</a>
+            <a href="#">Empresas Parceiras</a>
+            <a href="#">Conteúdo do site</a>
+        </div>
+        <section class="cursos">
+            <h2>Cursos Cadastrados</h2>
+            <div class="linha-acoes">
+                <p>Cadastre o conteúdo do curso. As turmas e inscrições são configuradas em <a href="#">Ofertas</a>.</p>
+                <a href="#" class="btn-novoCurso">+ Novo curso</a>
+            </div>
+            <form class="filtros">
+                <div>
+                    <label for="pesquisa">Buscar curso</label>
+                    <input type="text" name="pesquisa" id="pesquisa" placeholder="Desenvolvimento de Sistemas">
+                </div>
+                <div>
+                    <label for="situacao">Situação</label>
+                    <select name="situacao" id="situacao">
+                        <option value="todos">Todos</option>
+                        <option value="publicado">Publicado</option>
+                        <option value="rascunho">Rascunho</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-pesquisar">Buscar</button>
+            </form>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Imagem</th>
+                        <th>Curso</th>
+                        <th>Área</th>
+                        <th>Situação</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="assets/no-img.jpg" alt="Curso 1" style="width: 10%;"></td>
+                        <td>Desenvolvimento de Sistemas</td>
+                        <td>Tecnologia da Informação</td>
+                        <td><span class="publicado">Publicado</span></td>
+                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="assets/no-img.jpg" alt="Curso 2" style="width: 10%;"></td>
+                        <td>Elétrica Industrial</td>
+                        <td>Eletroeletrônica</td>
+                        <td><span class="publicado">Publicado</span></td>
+                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="assets/no-img.jpg" alt="Curso 3" style="width: 10%;"></td>
+                        <td>Mecânica Industrial</td>
+                        <td>Metalmecânica</td>
+                        <td><span class="rascunho">Rascunho</span></td>
+                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <img src="assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>
