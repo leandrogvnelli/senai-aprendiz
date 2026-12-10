@@ -5,12 +5,13 @@
 }
 
 main {
-    width: 85%;
-    margin: 25px auto;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-bottom: 3%;
 }
 
 h1 {
-    font-size: 25px;
+    font-size: 35px;
     color: #0f357b;
     margin-bottom: 18px;
 }
@@ -18,7 +19,7 @@ h1 {
 .admin-navBar {
     display: flex;
     background-color: #e0e1e3;
-    font-size: 16px;
+    font-size: 20px;
     margin: 10px 0px 25px;
     width: 100%;
     border: 1px solid #cbc9c9;
@@ -43,7 +44,7 @@ h1 {
 }
 
 h2 {
-    font-size: 23px;
+    font-size: 30px;
     color: #0f357b;
     margin-bottom: 15px;
 }
@@ -56,7 +57,7 @@ h2 {
 }
 
 .linha-acoes p {
-    font-size: 16px;
+    font-size: 20px;
     color: #333;
 }
 
@@ -86,7 +87,7 @@ h2 {
 }
 
 .filtros label {
-    font-size: 15px;
+    font-size: 20px;
     font-weight: bold;
 }
 
@@ -97,7 +98,7 @@ h2 {
     padding: 10px;
     border: 1px solid #bbb;
     background-color: white;
-    font-size: 15px;
+    font-size: 20px;
 }
 
 .btn-pesquisar {
@@ -107,14 +108,14 @@ h2 {
     color: white;
     border: none;
     border-radius: 4px;
-    font-size: 15px;
+    font-size: 20px;
     cursor: pointer;
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 15px;
+    font-size: 20px;
     color: #333;
 }
 
