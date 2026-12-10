@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: #0f357b;
+    border-bottom: 5px solid #0f357b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-mid {
+    display: flex;
+    margin-top: 5vh;
+    background-color: white;
+    font-size: 23px;
+    align-items: center;
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+.nav-bar {
+    display: flex;
+    background-color: #e0e1e3;
+    font-size: 20px;
+    padding: 0% 2% 0% 2%;
+    width: 100%;
+}
+
+.left {
+    display: flex;
+    width: 50%;
+    justify-content: left;
+}
+
+.right {
+    display: flex;
+    width: 50%;
+    justify-content: right;
+    gap: 1%;
+}
+
+.left a {
+    text-decoration: none;
+    padding: 2%;
+    color: black;
+}
+
+.left a:hover {
+    color: white;
+    background-color: #0f357b;
+}
+
+.left .clicado {
+    background-color: #0f357b;
+    color: white;
+}
+
+.left:has(a:hover) .clicado:not(:hover) {
+    color: black;
+    background-color: #e0e1e3;
+}
+
+.right a {
+    text-decoration: none;
+    padding-top: 2%;
+    padding-left: 3%;
+    padding-right: 3%;
+    color: black;
+    background-color: #0f357b;
+    margin-bottom: 0.3%;
+    color: white;
+    border-radius: 10px;
+    transition: background-color 0.2s;
+}
+
+.right a:hover {
+    background-color: #0a2558;
+}
+
+
+.right .nada {
+    background-color: #ea420000;
+    color: #06204e;
+}
+
+.right .nada:hover {
+    background-color: #bd360000;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* main */
+
+main {
+    display: flex;
+    flex-direction: column;
+    margin: 2%;
+    flex: 1;
+}
+
+
+footer {
+    display: flex;
+    width: 100%;
+    background-color: #0f357b;
+    align-items: center;
+    justify-content: center;
+    border-top: 6px solid #ea4300;
+
+}
+.titulo{
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+}
+.titulo h1{
+    color: #0f357b;
+    font-size: 34px;
+    margin-bottom: 0.5%;
+}
+
+.titulo p{
+    color: black;
+    font-size: 20px;
+    margin-bottom: 2%;
+}
+
+.buscar{
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+    width: 90%;
+    margin-right: 5%;
+}
+
+.buscar fieldset{
+    display: flex;
+    align-items: flex-end;
+    gap: 2%;
+    width: 100%;
+    padding: 2%;
+    background-color: #e9eaec;
+    border: 1px solid rgb(168, 166, 166);
+}
+
+.buscar input, select{
+    padding: 2%;
+    width: 100%;
+    font-size: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    gap: 8px;
+}
+
+.campo label{
+    font-weight: bold;
+}
+
+.btn-filtrar button{
+    padding: 13%;
+    width: 100px;
+    background-color: #0a2558;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.limpar a{
+    color: #0f357b;
+}
+
+.lista-cursos{
+    margin: 2% 5%;
+}
+.curso{
+    display: flex;
+    gap: 2%;
+    padding: 2% 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.curso img{
+    width: 210px;
+    height: 140px;
+    object-fit: cover;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    font-size: 20px;
+}
+
+.info h2{
+    color: #0f357b;
+    text-decoration: underline;
+}
+
+.conhecer{
+    background-color: #0f357b;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.acoes {
+    display: flex;
+    gap: 4%;
+    align-items: center;
+}
+
+.salvar{
+    color: #34495e;
+}
+
+.status{
+    background-color: #e5eee5;
+    color: #536653;
+    border: 1px solid #aab9aa;
+    padding: 6px 10px;
+    font-size: 20px;
+}
