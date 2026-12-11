@@ -4,13 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal de Aprendizagem - SENAI</title>
+    <title>Ofertas de cursos - SENAI Linhares</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/administracao.css">
+    <link rel="stylesheet" href="css/admin-paginas.css">
+    <link rel="stylesheet" href="css/admin-popup.css">
 </head>
 
 <body>
-
     <nav>
         <div class="nav-mid">
             <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
@@ -20,7 +21,6 @@
         <div class="nav-bar">
             <div class="left">
                 <a href="#" class="clicado">Administração</a>
-                <a href="#">Ver Portal</a>
             </div>
 
             <div class="right">
@@ -34,77 +34,95 @@
     <main>
         <h1>Administração do Portal</h1>
         <div class="admin-navBar">
-            <a href="#">Cursos</a>
-            <a href="#">Competências</a>
-            <a href="#" class="selecionado">Ofertas</a>
-            <a href="#">Empresas Parceiras</a>
-            <a href="#">Conteúdo do site</a>
+            <a href="administracao.html">Cursos</a>
+            <a href="competencias.html">Competências</a>
+            <a href="ofertas.html" class="selecionado" aria-current="page">Ofertas</a>
         </div>
-        <section class="cursos">
-            <h2>Ofertas Cadastradas</h2>
+        <section>
+            <h2>Ofertas de cursos</h2>
             <div class="linha-acoes">
-                <p>Gerencia as turmas, vagas e períodos de inscrição dos cursos.</p>
-                <a href="#" class="btn-novoCurso">+ Novo oferta</a>
+                <p>Defina onde, quando e como participar de cada curso.</p>
+                <button type="button" class="btn-novoCurso">+ Nova oferta</button>
             </div>
             <form class="filtros">
                 <div>
                     <label for="pesquisa">Curso</label>
                     <select name="pesquisa" id="pesquisa">
-                        <option value="desenvolvimento-de-sistemas">Desenvolvimento de Sistemas</option>
-                        <option value="eletrica-industrial">Elétrica Industrial</option>
-                        <option value="mecanica-industrial">Mecânica Industrial</option>
+                        <option value="">Todos os cursos</option>
+                        <option>Desenvolvimento de Sistemas</option>
+                        <option>Elétrica Industrial</option>
+                        <option>Mecânica Industrial</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="unidade-filtro">Unidade</label>
+                    <select name="unidade" id="unidade-filtro">
+                        <option>SENAI Linhares</option>
                     </select>
                 </div>
                 <div>
                     <label for="situacao">Situação</label>
                     <select name="situacao" id="situacao">
-                        <option value="todos">Todos</option>
-                        <option value="publicado">Publicado</option>
+                        <option value="todos">Todas</option>
+                        <option value="publicad">Publicada</option>
                         <option value="rascunho">Rascunho</option>
                     </select>
                 </div>
-                <button type="submit" class="btn-pesquisar">Buscar</button>
+                <button type="button" class="btn-pesquisar">Filtrar</button>
             </form>
-
-            <table>
-                <thead>
-                    <tr>
-                        <th>Curso</th>
-                        <th>Turma</th>
-                        <th>Vagas</th>
-                        <th>Inscrições</th>
-                        <th>Situação</th>
-                        <th>Ações</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Desenvolvimento de Sistemas</td>
-                        <td>2027.1</td>
-                        <td>30</td>
-                        <td>12/01 a 30/01</td>
-                        <td><span class="aberto">Abertas</span></td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
-                    </tr>
-                    <tr>
-                        <td>Elétrica Industrial</td>
-                        <td>2027.1</td>
-                        <td>25</td>
-                        <td>15/01 a 31/01</td>
-                        <td><span class="aberto">Abertas</span></td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
-                    </tr>
-                    <tr>
-                        <td>Mecânica Industrial</td>
-                        <td>2027.2</td>
-                        <td>20</td>
-                        <td>A definir</td>
-                        <td><span class="rascunho">Rascunho</span></td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
-                    </tr>
-                </tbody>
-
-            </table>
+            <div class="tabela-container">
+                <table id="tabela-ofertas">
+                    <thead>
+                        <tr>
+                            <th>Curso</th>
+                            <th>Unidade</th>
+                            <th>Turno</th>
+                            <th>Inscrições até</th>
+                            <th>Situação</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Desenvolvimento de Sistemas</td>
+                            <td>Linhares</td>
+                            <td>Tarde</td>
+                            <td>15/12/2026</td>
+                            <td>
+                                <span class="publicado">Publicada</span>
+                            </td>
+                            <td>
+                                <button type="button" class="link-botao" data-editar="popup-oferta">Editar oferta</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Elétrica Industrial</td>
+                            <td>Linhares</td>
+                            <td>Manhã</td>
+                            <td>15/12/2026</td>
+                            <td>
+                                <span class="publicado">Publicada</span>
+                            </td>
+                            <td>
+                                <button type="button" class="link-botao" data-editar="popup-oferta">Editar oferta</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Mecânica Industrial</td>
+                            <td>Linhares</td>
+                            <td>Tarde</td>
+                            <td>Não definido</td>
+                            <td>
+                                <span class="rascunho">Rascunho</span>
+                            </td>
+                            <td>
+                                <button type="button" class="link-botao" data-editar="popup-oferta">Editar oferta</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="aviso">Confira os requisitos, as datas e o endereço oficial de inscrição antes de publicar.</p>
         </section>
     </main>
 
@@ -114,6 +132,93 @@
             Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
     </footer>
 
+    <dialog class="popup" id="popup-oferta" aria-labelledby="popup-titulo" data-tipo="oferta">
+        <div class="popup-cabecalho">
+            <h2 id="popup-titulo">Editar oferta</h2>
+            <button type="button" class="popup-fechar" data-fechar aria-label="Fechar janela">×</button>
+        </div>
+        <form class="popup-formulario" method="post" novalidate>
+            <div class="popup-conteudo">
+                <div class="popup-campos">
+                    <div class="popup-campo">
+                        <label for="popup-nome">Curso</label>
+                        <select id="popup-nome" name="nome">
+                            <option value="">Selecione</option>
+                            <!-- Os cursos serão preenchidos pelo PHP. -->
+                        </select>
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-unidade">Unidade</label>
+                        <select id="popup-unidade" name="unidade">
+                            <option value="">Selecione</option>
+                            <option value="SENAI Linhares">SENAI Linhares</option>
+                        </select>
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-turno">Turno</label>
+                        <select id="popup-turno" name="turno">
+                            <option value="">Selecione</option>
+                            <option value="Manhã">Manhã</option>
+                            <option value="Tarde">Tarde</option>
+                            <option value="Noite">Noite</option>
+                        </select>
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-inicio">Início previsto</label>
+                        <input type="date" id="popup-inicio" name="inicio">
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-inscricoes_inicio">Início das inscrições</label>
+                        <input type="date" id="popup-inscricoes_inicio" name="inscricoes_inicio">
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-prazo">Fim das inscrições</label>
+                        <input type="date" id="popup-prazo" name="prazo">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-idade">Idade exigida</label>
+                        <input type="text" id="popup-idade" name="idade">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-escolaridade">Escolaridade exigida</label>
+                        <input type="text" id="popup-escolaridade" name="escolaridade">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-link_inscricao">Link oficial da inscrição</label>
+                        <input type="url" id="popup-link_inscricao" name="link_inscricao">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-link_edital">Link dos requisitos / edital</label>
+                        <input type="url" id="popup-link_edital" name="link_edital">
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-situacao">Situação</label>
+                        <select id="popup-situacao" name="situacao">
+                            <option value="">Selecione</option>
+                            <option value="Publicada">Publicada</option>
+                            <option value="Rascunho">Rascunho</option>
+                            <option value="Encerrada">Encerrada</option>
+                        </select>
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-modalidade">Modalidade</label>
+                        <select id="popup-modalidade" name="modalidade">
+                            <option value="">Selecione</option>
+                            <option value="Presencial">Presencial</option>
+                            <option value="Semipresencial">Semipresencial</option>
+                            <option value="A distância">A distância</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="popup-rodape">
+                <button type="button" class="popup-salvar">Salvar alterações</button>
+                <button type="button" class="popup-cancelar" data-fechar>Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="js/admin-popup.js"></script>
 </body>
 
 </html>

@@ -7,6 +7,7 @@
     <title>Portal de Aprendizagem - SENAI</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/administracao.css">
+    <link rel="stylesheet" href="css/admin-popup.css">
 </head>
 
 <body>
@@ -20,7 +21,6 @@
         <div class="nav-bar">
             <div class="left">
                 <a href="#" class="clicado">Administração</a>
-                <a href="#">Ver Portal</a>
             </div>
 
             <div class="right">
@@ -34,11 +34,9 @@
     <main>
         <h1>Administração do Portal</h1>
         <div class="admin-navBar">
-            <a href="#" class="selecionado">Cursos</a>
+            <a href="administracao.html" class="selecionado">Cursos</a>
             <a href="competencias.html">Competências</a>
-            <a href="#">Ofertas</a>
-            <a href="#">Empresas Parceiras</a>
-            <a href="#">Conteúdo do site</a>
+            <a href="ofertas.html">Ofertas</a>
         </div>
         <section class="cursos">
             <h2>Cursos Cadastrados</h2>
@@ -78,21 +76,21 @@
                         <td>Desenvolvimento de Sistemas</td>
                         <td>Tecnologia da Informação</td>
                         <td><span class="publicado">Publicado</span></td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
+                        <td><button type="button" class="editar-popup" data-editar="popup-curso">Editar</button> | <a href="#">Excluir</a></td>
                     </tr>
                     <tr>
                         <td><img src="assets/no-img.jpg" alt="Curso 2" style="width: 10%;"></td>
                         <td>Elétrica Industrial</td>
                         <td>Eletroeletrônica</td>
                         <td><span class="publicado">Publicado</span></td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
+                        <td><button type="button" class="editar-popup" data-editar="popup-curso">Editar</button> | <a href="#">Excluir</a></td>
                     </tr>
                     <tr>
                         <td><img src="assets/no-img.jpg" alt="Curso 3" style="width: 10%;"></td>
                         <td>Mecânica Industrial</td>
                         <td>Metalmecânica</td>
                         <td><span class="rascunho">Rascunho</span></td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
+                        <td><button type="button" class="editar-popup" data-editar="popup-curso">Editar</button> | <a href="#">Excluir</a></td>
                     </tr>
                 </tbody>
 
@@ -106,6 +104,69 @@
             Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
     </footer>
 
+    <dialog class="popup" id="popup-curso" aria-labelledby="popup-titulo" data-tipo="curso">
+        <div class="popup-cabecalho">
+            <h2 id="popup-titulo">Editar curso</h2>
+            <button type="button" class="popup-fechar" data-fechar aria-label="Fechar janela">×</button>
+        </div>
+        <form class="popup-formulario" method="post" novalidate enctype="multipart/form-data">
+            <div class="popup-conteudo">
+                <div class="popup-campos">
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-nome">Nome do curso</label>
+                        <input type="text" id="popup-nome" name="nome">
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-area">Área</label>
+                        <select id="popup-area" name="area">
+                            <option value="">Selecione</option>
+                            <option value="Tecnologia da Informação">Tecnologia da Informação</option>
+                            <option value="Eletroeletrônica">Eletroeletrônica</option>
+                            <option value="Metalmecânica">Metalmecânica</option>
+                        </select>
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-carga">Carga horária (horas)</label>
+                        <input type="number" id="popup-carga" name="carga" min="1" step="1">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-resumo">Resumo</label>
+                        <textarea id="popup-resumo" name="resumo" rows="3"></textarea>
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-descricao">Descrição completa</label>
+                        <textarea id="popup-descricao" name="descricao" rows="3"></textarea>
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-foto">Foto de capa</label>
+                        <input type="file" id="popup-foto" name="foto" accept="image/png,image/jpeg">
+                    </div>
+                    <div class="popup-campo">
+                        <label for="popup-video">Vídeo de apresentação</label>
+                        <input type="file" id="popup-video" name="video" accept="video/mp4">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-descricao_imagem">Descrição da imagem</label>
+                        <input type="text" id="popup-descricao_imagem" name="descricao_imagem">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-situacao">Situação</label>
+                        <select id="popup-situacao" name="situacao">
+                            <option value="">Selecione</option>
+                            <option value="Publicado">Publicado</option>
+                            <option value="Rascunho">Rascunho</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="popup-rodape">
+                <button type="button" class="popup-salvar">Salvar alterações</button>
+                <button type="button" class="popup-cancelar" data-fechar>Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="js/admin-popup.js"></script>
 </body>
 
 </html>

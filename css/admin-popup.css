@@ -1,0 +1,196 @@
+/* Janela simples por cima da página. */
+.popup {
+    width: 74%;
+    max-width: 92%;
+    max-height: 88vh;
+    margin: auto;
+    padding: 0;
+    color: #333;
+    background-color: white;
+    border: 1px solid #999;
+    border-top: 6px solid #0f357b;
+    border-radius: 3px;
+    box-shadow: 0 8px 28px #0006;
+    font-size: 20px;
+    overflow: hidden;
+}
+
+.popup[open] {
+    display: flex;
+    flex-direction: column;
+    animation: aparecer-popup 0.18s ease-out;
+}
+
+.popup::backdrop {
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+body.popup-aberto {
+    overflow: hidden;
+}
+
+.popup[data-tipo="materia"] {
+    width: 45%;
+}
+
+.popup-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3%;
+    padding: 2vh 3%;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ccc;
+    flex-shrink: 0;
+}
+
+.popup-cabecalho h2 {
+    margin: 0;
+    color: #0f357b;
+    font-size: 30px;
+}
+
+.popup-fechar {
+    padding: 0 1%;
+    border: none;
+    background: none;
+    color: #555;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.popup-fechar:hover {
+    color: #0f357b;
+}
+
+.popup-formulario {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.popup-conteudo {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 2.5vh 3%;
+    min-height: 0;
+}
+
+.popup-campos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5vh 4%;
+}
+
+.popup-campo {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    min-width: 0;
+    gap: 1vh;
+}
+
+.popup-inteiro {
+    width: 100%;
+}
+
+.popup-campo label {
+    font-weight: bold;
+}
+
+.popup-campo input,
+.popup-campo textarea,
+.popup-campo select {
+    width: 100%;
+    min-width: 0;
+    padding: 1vh 2%;
+    border: 1px solid #aaa;
+    border-radius: 0;
+    background-color: white;
+    color: #333;
+    font: inherit;
+    line-height: 1.4;
+}
+
+.popup-campo textarea {
+    resize: vertical;
+}
+
+.popup-campo input[type="file"] {
+    background-color: #f6f6f6;
+}
+
+.popup-campo input::file-selector-button {
+    font: inherit;
+}
+
+.popup-rodape {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 2%;
+    padding: 2vh 3%;
+    border-top: 1px solid #ccc;
+    background-color: #f0f0f0;
+    flex-shrink: 0;
+}
+
+.popup-salvar,
+.popup-cancelar {
+    font: inherit;
+    padding: 1.3vh 3%;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.popup-salvar {
+    background-color: #ea4300;
+    border: 1px solid #ea4300;
+    color: white;
+}
+
+.popup-salvar:hover {
+    background-color: #bd3600;
+}
+
+.popup-cancelar {
+    border: 1px solid #aaa;
+    background-color: white;
+    color: #333;
+}
+
+.popup-cancelar:hover {
+    background-color: #e0e1e3;
+}
+
+.editar-popup {
+    border: none;
+    padding: 0;
+    background: none;
+    color: #173b70;
+    text-decoration: underline;
+    font: inherit;
+    cursor: pointer;
+}
+
+@keyframes aparecer-popup {
+    from { opacity: 0; transform: translateY(-2vh); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 800px) {
+    .popup,
+    .popup[data-tipo="materia"] {
+        width: 92%;
+    }
+
+    .popup-campo {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .popup[open] {
+        animation: none;
+    }
+}

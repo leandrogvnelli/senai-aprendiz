@@ -4,13 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal de Aprendizagem - SENAI</title>
+    <title>Grade dos cursos - SENAI Linhares</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/competencias.css">
+    <link rel="stylesheet" href="css/administracao.css">
+    <link rel="stylesheet" href="css/admin-paginas.css">
+    <link rel="stylesheet" href="css/admin-popup.css">
 </head>
 
 <body>
-
     <nav>
         <div class="nav-mid">
             <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
@@ -20,7 +21,6 @@
         <div class="nav-bar">
             <div class="left">
                 <a href="#" class="clicado">Administração</a>
-                <a href="#">Ver Portal</a>
             </div>
 
             <div class="right">
@@ -32,67 +32,120 @@
     </nav>
 
     <main>
-         <h1>Administração do Portal</h1>
+        <h1>Administração do Portal</h1>
         <div class="admin-navBar">
             <a href="administracao.html">Cursos</a>
-            <a href="competencias.html" class="selecionado">Competências</a>
-            <a href="#">Ofertas</a>
-            <a href="#">Empresas Parceiras</a>
-            <a href="#">Conteúdo do site</a>
+            <a href="competencias.html" class="selecionado" aria-current="page">Competências</a>
+            <a href="ofertas.html">Ofertas</a>
         </div>
-        <section class="cursos">
-            <h2>Competências cadastradas</h2>
+        <section>
+            <h2>Grade dos cursos</h2>
             <div class="linha-acoes">
-                <p>Cadastre as competências profissionais relacionadas aos cursos.</p>
-                <a href="#" class="btn-novoCurso">+ Nova competência</a>
+                <p>Organize as matérias e a carga horária de cada curso.</p>
+                <a href="#editar-materia" class="btn-novoCurso" id="nova-materia">+ Nova matéria</a>
             </div>
-            <form class="filtros">
+            <div class="filtros">
                 <div>
-                    <label for="pesquisa">Buscar competência</label>
-                    <input type="text" name="pesquisa" id="pesquisa" placeholder="Digite a competência...">
-                </div>
-                <div>
-                    <label for="situacao">Área</label>
-                    <select name="situacao" id="situacao">
-                        <option value="TI">Tecnologia da informação</option>
-                        <option value="eletroeletronica">Eletroeletrônica</option>
-                        <option value="metalmecanica">Metalmecânica</option>
+                    <label for="curso-grade">Curso</label>
+                    <select id="curso-grade" name="curso">
+                        <option value="sistemas">Desenvolvimento de Sistemas</option>
+                        <option value="eletrica">Elétrica Industrial</option>
+                        <option value="mecanica">Mecânica Industrial</option>
                     </select>
                 </div>
-                <button type="submit" class="btn-pesquisar">Buscar</button>
-            </form>
+                <p class="total-grade">
+                    Carga total:
+                    <strong id="total-horas">1200 h</strong>
+                </p>
+            </div>
+            <div class="duas-colunas grade-colunas">
+                <div class="tabela-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Matéria</th>
+                                <th>Carga horária</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="materias">
+                            <tr>
+                                <td>Lógica de programação</td>
+                                <td>200 h</td>
+                                <td>
+                                    <button type="button" class="link-botao" data-editar="popup-materia">Editar</button>
+                                    |
+                                    <button type="button" class="link-botao">Remover</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Desenvolvimento web</td>
+                                <td>240 h</td>
+                                <td>
+                                    <button type="button" class="link-botao" data-editar="popup-materia">Editar</button>
+                                    |
+                                    <button type="button" class="link-botao">Remover</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Banco de dados</td>
+                                <td>200 h</td>
+                                <td>
+                                    <button type="button" class="link-botao" data-editar="popup-materia">Editar</button>
+                                    |
+                                    <button type="button" class="link-botao">Remover</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Programação de sistemas</td>
+                                <td>240 h</td>
+                                <td>
+                                    <button type="button" class="link-botao" data-editar="popup-materia">Editar</button>
+                                    |
+                                    <button type="button" class="link-botao">Remover</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Projeto integrador</td>
+                                <td>320 h</td>
+                                <td>
+                                    <button type="button" class="link-botao" data-editar="popup-materia">Editar</button>
+                                    |
+                                    <button type="button" class="link-botao">Remover</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th>Total</th>
+                                <td id="total-tabela">1200 h</td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                    
+                </div>
+                <form class="formulario" id="form-materia" novalidate>
+                    <fieldset id="editar-materia">
+                        <legend id="titulo-materia">Adicionar matéria</legend>
+                        <div class="campos">
+                            <div class="campo campo-inteiro">
+                                <label for="materia">Nome da matéria</label>
+                                <input type="text" name="materia" id="materia" value="" >
+                            </div>
+                            <div class="campo campo-inteiro">
+                                <label for="horas">Carga horária (horas)</label>
+                                <input type="number" name="horas" id="horas" value="" min="1" step="1">
+                            </div>
+                        </div>
+                        <div class="acoes-formulario">
+                            <button type="button" class="btn-novoCurso">Salvar matéria</button>
+                            <button type="button" class="link-botao" id="cancelar-materia">Cancelar</button>
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>Competência</th>
-                        <th>Área</th>
-                        <th>Cursos vinculados</th>
-                        <th>Ações</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Lógica de programação</td>
-                        <td>Tecnologia da Informação</td>
-                        <td>Desenvolvimento de Sistemas</td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
-                    </tr>
-                    <tr>
-                        <td>Instalações elétricas</td>
-                        <td>Eletroeletrônica</td>
-                        <td>Elétrica Industrial</td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
-                    </tr>
-                    <tr>
-                        <td>Leitura e interpretação de desenhos</td>
-                        <td>Metalmecânica</td>
-                        <td>Mecânica Industrial</td>
-                        <td><a href="#">Editar</a> | <a href="#">Excluir</a></td>
-                    </tr>
-                </tbody>
-
-            </table>
         </section>
     </main>
 
@@ -101,5 +154,33 @@
         <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
             Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
     </footer>
+
+    <dialog class="popup" id="popup-materia" aria-labelledby="popup-titulo" data-tipo="materia">
+        <div class="popup-cabecalho">
+            <h2 id="popup-titulo">Editar matéria</h2>
+            <button type="button" class="popup-fechar" data-fechar aria-label="Fechar janela">×</button>
+        </div>
+        <form class="popup-formulario" method="post" novalidate>
+            <div class="popup-conteudo">
+                <div class="popup-campos">
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-nome">Matéria</label>
+                        <input type="text" id="popup-nome" name="nome">
+                    </div>
+                    <div class="popup-campo popup-inteiro">
+                        <label for="popup-horas">Carga horária (horas)</label>
+                        <input type="number" id="popup-horas" name="horas" min="1" step="1">
+                    </div>
+                </div>
+            </div>
+            <div class="popup-rodape">
+                <button type="button" class="popup-salvar">Salvar alterações</button>
+                <button type="button" class="popup-cancelar" data-fechar>Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="js/admin-popup.js"></script>
 </body>
+
 </html>

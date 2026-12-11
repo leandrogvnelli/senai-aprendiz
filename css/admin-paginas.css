@@ -1,0 +1,301 @@
+/* O conteúdo usa a mesma fonte das telas de administração. */
+main {
+    font-size: 20px;
+    color: #333;
+}
+
+main [hidden] {
+    display: none !important;
+}
+
+main a {
+    color: #173b70;
+}
+
+.admin-navBar,
+.linha-acoes,
+.filtros {
+    flex-wrap: wrap;
+}
+
+.linha-acoes {
+    gap: 2vh 2%;
+}
+
+.linha-acoes h2 {
+    margin-bottom: 0;
+}
+
+.btn-novoCurso,
+.btn-pesquisar {
+    display: inline-block;
+    font-family: inherit;
+    font-size: 20px;
+    line-height: 1.3;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+main .btn-novoCurso {
+    color: white;
+    background-color: #ea4300;
+}
+
+.btn-novoCurso:hover {
+    background-color: #bd3600;
+}
+
+.btn-pesquisar:hover {
+    background-color: #0a2558;
+}
+
+.filtros div {
+    min-width: 20%;
+}
+
+.filtros input,
+.filtros select {
+    min-width: 0;
+}
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+    min-width: 0;
+}
+
+td {
+    line-height: 1.5;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f6f6f6;
+}
+
+.publicado,
+.aberto,
+.rascunho,
+.pendente {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.pendente {
+    color: #805818;
+    border: 1px solid #d3b977;
+    background-color: #fff8e8;
+    padding: 5px 10px;
+}
+
+.sem-foto {
+    font-size: 18px;
+    color: #666;
+}
+
+.descricao-pagina {
+    display: block;
+    margin-bottom: 3vh;
+    line-height: 1.5;
+}
+
+.titulo-secao {
+    margin-top: 4vh;
+}
+
+.duas-colunas,
+.tres-colunas {
+    display: flex;
+    gap: 2%;
+    align-items: stretch;
+}
+
+.duas-colunas > * {
+    width: 49%;
+    min-width: 0;
+}
+
+.tres-colunas > * {
+    width: 32%;
+    min-width: 0;
+}
+
+.grade-colunas > .tabela-container {
+    width: 64%;
+}
+
+.grade-colunas > .formulario {
+    width: 34%;
+}
+
+.formulario fieldset {
+    border: 1px solid #bbb;
+    padding: 2.5vh 2%;
+    margin-bottom: 3vh;
+    min-width: 0;
+    background-color: white;
+}
+
+.formulario legend {
+    padding: 0 1%;
+    font-size: 25px;
+    color: #0f357b;
+}
+
+.campos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5vh 4%;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    min-width: 0;
+    gap: 1vh;
+}
+
+.campo-inteiro {
+    width: 100%;
+}
+
+.campo label {
+    font-weight: bold;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 1.2vh 2%;
+    border: 1px solid #aaa;
+    background-color: white;
+    color: #333;
+    font-size: 20px;
+    line-height: 1.4;
+    border-radius: 0;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.campo input[type="file"] {
+    background-color: #f6f6f6;
+}
+
+.campo input::file-selector-button {
+    font: inherit;
+    margin-right: 2%;
+    cursor: pointer;
+}
+
+.acoes-formulario {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2vh 3%;
+    margin-top: 3vh;
+}
+
+.link-botao {
+    font: inherit;
+    color: #173b70;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.previa-arquivo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    min-height: 15vh;
+    padding: 2vh 2%;
+    margin: 2vh 0;
+    text-align: center;
+    color: #555;
+}
+
+.previa-arquivo img {
+    max-width: 100%;
+    height: 18vh;
+    object-fit: contain;
+}
+
+.previa-icone img {
+    height: 8vh;
+}
+
+.formulario video {
+    width: 100%;
+    max-height: 32vh;
+    background-color: #111;
+    margin: 2vh 0;
+}
+
+.formulario .tabela-container {
+    margin: 2vh 0;
+}
+
+.formulario fieldset > .link-botao,
+.formulario fieldset > a {
+    display: inline-block;
+    margin: 2vh 0;
+}
+
+.formulario p {
+    line-height: 1.5;
+}
+
+.nota {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.5;
+    margin: 2vh 0;
+}
+
+.aviso {
+    background-color: #f0f5fb;
+    border-left: 4px solid #0f357b;
+    padding: 2vh 1.5%;
+    margin: 3vh 0;
+    line-height: 1.5;
+}
+
+.total-grade {
+    padding-bottom: 1vh;
+}
+
+#editar-materia,
+#analisar-empresa {
+    scroll-margin-top: 30vh;
+}
+
+@media (max-width: 1000px) {
+    .duas-colunas,
+    .tres-colunas {
+        flex-wrap: wrap;
+    }
+
+    .duas-colunas > *,
+    .tres-colunas > *,
+    .grade-colunas > .tabela-container,
+    .grade-colunas > .formulario {
+        width: 100%;
+    }
+
+    .campo {
+        width: 100%;
+    }
+
+    .filtros div {
+        flex-basis: 100%;
+    }
+}
