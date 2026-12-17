@@ -29,7 +29,7 @@
 }
 
 .input-nome{
-    width: 90% !important;
+    width: 94% !important;
     padding: 0.9%;
     margin-bottom: 1%;
     border-radius: 5px;
@@ -109,7 +109,7 @@
 }
 
 .camposenha{
-    margin-left: 2%;
+    margin-left: 0.4%;
     font-weight: bold;
     display: flex;
     flex-direction: column;
@@ -141,7 +141,7 @@
 }
 
 .btn-senha button{
-    margin-left: 2%;
+    margin-left: 35%;
     padding: 1.5%;
     width: 30%;
     background-color: #0f357b;
@@ -161,4 +161,9 @@
     border: 1px solid #a09d9d;
     padding: 30px 20px 20px 20px;
     margin: 20px;
+}
+
+.btn-salvar button {
+    margin-top: 20px;
+    margin-left: 34%;
 }
