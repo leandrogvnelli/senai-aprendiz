@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados da empresa - SENAI Linhares</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/administracao.css">
+    <link rel="stylesheet" href="../css/admin-paginas.css">
+    <link rel="stylesheet" href="../css/curso-empresa.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-mid">
+            <img src="../assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+        <div class="nav-bar">
+            <div class="left">
+                <a href="ofertas-cursos.html">Ofertas de cursos</a>
+                <a href="dados-empresa.html" class="clicado" aria-current="page">Dados da empresa</a>
+            </div>
+            <div class="right">
+                <a href="dados-empresa.html" class="nada">Indústria Alfa</a>
+                <a href="login.html">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Dados da empresa</h1>
+        <form class="formulario" method="post">
+            <fieldset>
+                <legend>Identificação e contato</legend>
+                <div class="campos">
+                    <div class="campo">
+                        <label for="razao_social">Razão social</label>
+                        <input type="text" name="razao_social" id="razao_social" value="Indústria Alfa Ltda.">
+                    </div>
+                    <div class="campo">
+                        <label for="nome_fantasia">Nome fantasia</label>
+                        <input type="text" name="nome_fantasia" id="nome_fantasia" value="Indústria Alfa">
+                    </div>
+                    <div class="campo">
+                        <label for="cnpj">CNPJ</label>
+                        <input type="text" name="cnpj" id="cnpj" value="00.000.000/0000-00">
+                    </div>
+                    <div class="campo">
+                        <label for="inscricao_estadual">Inscrição estadual (se houver)</label>
+                        <input type="text" name="inscricao_estadual" id="inscricao_estadual">
+                    </div>
+                    <div class="campo">
+                        <label for="responsavel">Responsável</label>
+                        <input type="text" name="responsavel" id="responsavel" value="Marina Souza">
+                    </div>
+                    <div class="campo">
+                        <label for="cargo">Cargo</label>
+                        <input type="text" name="cargo" id="cargo" value="Recursos Humanos">
+                    </div>
+                    <div class="campo">
+                        <label for="email">E-mail corporativo</label>
+                        <input type="email" name="email" id="email" value="rh@alfa.example">
+                    </div>
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" name="telefone" id="telefone">
+                    </div>
+                </div>
+                <div class="acoes-formulario">
+                    <button type="button" class="btn-novoCurso">Salvar dados</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <img src="../assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>

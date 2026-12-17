@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresas parceiras - SENAI Linhares</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/administracao.css">
+    <link rel="stylesheet" href="../css/admin-paginas.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-mid">
+            <img src="../assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+
+        <div class="nav-bar">
+            <div class="left">
+                <a href="#" class="clicado">Administração</a>
+            </div>
+
+            <div class="right">
+                <a href="login.html" class="nada" style="color: black; background-color: #e0e0e0;">Administrador
+                    SENAI</a>
+                <a href="login.html?tipo=aluno">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Administração do Portal</h1>
+        <div class="admin-navBar">
+            <a href="administracao.html">Cursos</a>
+            <a href="competencias.html">Competências</a>
+            <a href="ofertas.html">Ofertas</a>
+            <a href="empresas-parceiras.html" class="selecionado" aria-current="page">Empresas parceiras</a>
+            <a href="alunos.html">Alunos</a>
+        </div>
+
+        <section>
+            <h2>Empresas parceiras</h2>
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome da empresa</th>
+                            <th>CNPJ</th>
+                            <th>Válido</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><label for="empresa-1">Indústria Alfa</label></td>
+                            <td>00.000.000/0000-00</td>
+                            <td><input type="checkbox" id="empresa-1" name="validas[]" value="1" checked></td>
+                        </tr>
+                        <tr>
+                            <td><label for="empresa-2">WEG</label></td>
+                            <td>11.111.111/0001-01</td>
+                            <td><input type="checkbox" id="empresa-2" name="validas[]" value="2" checked></td>
+                        </tr>
+                        <tr>
+                            <td><label for="empresa-3">Brametal</label></td>
+                            <td>22.222.222/0002-02</td>
+                            <td><input type="checkbox" id="empresa-3" name="validas[]" value="3" checked></td>
+                        </tr>
+                        <tr>
+                            <td><label for="empresa-4">Panam</label></td>
+                            <td>33.333.333/0003-03</td>
+                            <td><input type="checkbox" id="empresa-4" name="validas[]" value="4"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="../assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>

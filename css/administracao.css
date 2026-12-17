@@ -17,6 +17,7 @@ h1 {
 }
 
 .admin-navBar {
+    flex-wrap: wrap;
     display: flex;
     background-color: #e0e1e3;
     font-size: 20px;
