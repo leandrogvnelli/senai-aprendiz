@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alunos inscritos - SENAI Linhares</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/administracao.css">
+    <link rel="stylesheet" href="css/admin-paginas.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+
+        <div class="nav-bar">
+            <div class="left">
+                <a href="#" class="clicado">Administração</a>
+            </div>
+
+            <div class="right">
+                <a href="login.html" class="nada" style="color: black; background-color: #e0e0e0;">Administrador
+                    SENAI</a>
+                <a href="login.html?tipo=aluno">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Administração do Portal</h1>
+        <div class="admin-navBar">
+            <a href="administracao.html">Cursos</a>
+            <a href="competencias.html">Competências</a>
+            <a href="ofertas.html">Ofertas</a>
+            <a href="empresas-parceiras.html">Empresas parceiras</a>
+            <a href="alunos.html" class="selecionado" aria-current="page">Alunos</a>
+        </div>
+
+        <section>
+            <div class="linha-acoes">
+                <h2>Alunos inscritos</h2>
+                <button type="button" class="btn-novoCurso">Baixar lista de chamada em PDF</button>
+            </div>
+            <div class="filtros">
+                <div>
+                    <label for="curso">Curso</label>
+                    <select name="curso" id="curso">
+                        <option value="">Todos os cursos</option>
+                        <option>Desenvolvimento de Sistemas</option>
+                        <option>Elétrica Industrial</option>
+                        <option>Mecânica Industrial</option>
+                    </select>
+                </div>
+                <button type="button" class="btn-pesquisar">Filtrar</button>
+            </div>
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome do aluno</th>
+                            <th>CPF</th>
+                            <th>Curso</th>
+                            <th>Turno</th>
+                            <th>Data da prova</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ana Martins</td>
+                            <td>***.125.481-**</td>
+                            <td>Desenvolvimento de Sistemas</td>
+                            <td>Tarde</td>
+                            <td>16/01/2027</td>
+                        </tr>
+                        <tr>
+                            <td>Bruno Ferreira</td>
+                            <td>***.282.501-**</td>
+                            <td>Elétrica Industrial</td>
+                            <td>Manhã</td>
+                            <td>16/01/2027</td>
+                        </tr>
+                        <tr>
+                            <td>Camila Santos</td>
+                            <td>***.324.923-**</td>
+                            <td>Desenvolvimento de Sistemas</td>
+                            <td>Tarde</td>
+                            <td>16/01/2027</td>
+                        </tr>
+                        <tr>
+                            <td>Daniel Costa</td>
+                            <td>***.495.102-**</td>
+                            <td>Elétrica Industrial</td>
+                            <td>Manhã</td>
+                            <td>16/01/2027</td>
+                        </tr>
+                        <tr>
+                            <td>Gabriel Souza</td>
+                            <td>***.579.184-**</td>
+                            <td>Desenvolvimento de Sistemas</td>
+                            <td>Tarde</td>
+                            <td>16/01/2027</td>
+                        </tr>
+                        <tr>
+                            <td>Julia Oliveira</td>
+                            <td>***.612.546-**</td>
+                            <td>Elétrica Industrial</td>
+                            <td>Manhã</td>
+                            <td>16/01/2027</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>

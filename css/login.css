@@ -28,6 +28,52 @@ form label {
     margin-bottom: 4%;
 }
 
+#form-empresa {
+    padding-block: 2.5vh;
+    margin-bottom: 2.5vh;
+}
+
+.campos-empresa {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 1.5vh 4%;
+}
+
+.campos-empresa div {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 48%;
+    min-width: 0;
+}
+
+.campos-empresa label {
+    margin-bottom: 0.6vh;
+}
+
+.campos-empresa input {
+    width: 100%;
+    padding: 0.8vh 0.4em;
+    margin-bottom: 0;
+}
+
+#form-empresa button {
+    width: 100%;
+    margin-top: 2.5vh;
+}
+
+@media (max-width: 1365px) {
+    .campos-empresa {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .campos-empresa div {
+        flex-basis: 100%;
+    }
+}
+
 button {
     padding: 2%;
     font-size: 25px;

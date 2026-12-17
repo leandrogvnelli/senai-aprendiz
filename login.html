@@ -38,8 +38,8 @@
 
                 
                 <form id="form-login" action="" method="post" data-titulo="Entrar no portal">
-                    <label for="usuario">Usuário</label>
-                    <input type="text" name="usuario" id="usuario">
+                    <label for="email-login">Email</label>
+                    <input type="email" name="email" id="email-login">
 
                     <label for="senha-login">Senha</label>
                     <input type="password" name="senha" id="senha-login">
@@ -50,7 +50,7 @@
             
                 <form id="form-aluno" action="" method="post" data-titulo="Criar conta de aluno"
                     hidden>
-                    <label for="nome-aluno">Nome</label>
+                    <label for="nome-aluno">Nome Completo</label>
                     <input type="text" name="nome" id="nome-aluno">
 
                     <label for="email-aluno">Email</label>
@@ -68,19 +68,46 @@
 
                 <form id="form-empresa" action="" method="post" data-titulo="Cadastrar empresa"
                     hidden>
-                    <label for="razao-social">Razão social</label>
-                    <input type="text" name="razao_social" id="razao-social">
+                    <div class="campos-empresa">
+                        <div>
+                            <label for="razao-social">Razão social</label>
+                            <input type="text" name="razao_social" id="razao-social">
+                        </div>
+                        <div>
+                            <label for="nome-fantasia">Nome fantasia</label>
+                            <input type="text" name="nome_fantasia" id="nome-fantasia">
+                        </div>
+                        <div>
+                            <label for="cnpj">CNPJ</label>
+                            <input type="text" name="cnpj" id="cnpj">
+                        </div>
+                        <div>
+                            <label for="inscricao-estadual">Inscrição estadual</label>
+                            <input type="text" name="inscricao_estadual" id="inscricao-estadual" placeholder="Se houver">
+                        </div>
+                        <div>
+                            <label for="responsavel">Responsável</label>
+                            <input type="text" name="responsavel" id="responsavel">
+                        </div>
+                        <div>
+                            <label for="cargo">Cargo</label>
+                            <input type="text" name="cargo" id="cargo">
+                        </div>
+                        <div>
+                            <label for="email-empresa">Email corporativo</label>
+                            <input type="email" name="email" id="email-empresa">
+                        </div>
+                        <div>
+                            <label for="telefone-empresa">Telefone</label>
+                            <input type="tel" name="telefone" id="telefone-empresa">
+                        </div>
+                        <div>
+                            <label for="senha-empresa">Senha</label>
+                            <input type="password" name="senha" id="senha-empresa">
+                        </div>
+                    </div>
 
-                    <label for="cnpj">CNPJ</label>
-                    <input type="text" name="cnpj" id="cnpj">
-
-                    <label for="email-empresa">Email da empresa</label>
-                    <input type="email" name="email" id="email-empresa">
-
-                    <label for="senha-empresa">Senha</label>
-                    <input type="password" name="senha" id="senha-empresa">
-
-                    <button type="submit" style="width: 100%;">Cadastrar empresa</button>
+                    <button type="submit">Cadastrar empresa</button>
                 </form>
             </div>
 

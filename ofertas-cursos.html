@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas de cursos - SENAI Linhares</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/administracao.css">
+    <link rel="stylesheet" href="css/admin-paginas.css">
+    <link rel="stylesheet" href="css/curso-empresa.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+        <div class="nav-bar">
+            <div class="left">
+                <a href="ofertas-cursos.html" class="clicado" aria-current="page">Ofertas de cursos</a>
+                <a href="dados-empresa.html">Dados da empresa</a>
+            </div>
+            <div class="right">
+                <a href="dados-empresa.html" class="nada">Indústria Alfa</a>
+                <a href="login.html">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <h1>Ofertas de cursos</h1>
+        <p class="descricao-pagina">Indústria Alfa &middot; SENAI Linhares</p>
+        <p class="instrucao">Marque os cursos que sua empresa deseja ofertar.</p>
+
+        <form>
+            <div class="tabela-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ofertar</th>
+                            <th>Curso</th>
+                            <th>Turno</th>
+                            <th>Início previsto</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="checkbox" name="cursos[]" value="1" id="sistemas" checked></td>
+                            <td><label for="sistemas">Desenvolvimento de Sistemas</label></td>
+                            <td>Tarde</td>
+                            <td>08/02/2027</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox" name="cursos[]" value="2" id="eletrica"></td>
+                            <td><label for="eletrica">Elétrica Industrial</label></td>
+                            <td>Manhã</td>
+                            <td>15/02/2027</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="acoes-formulario">
+                <button type="button" class="btn-novoCurso">Salvar cursos ofertados</button>
+            </div>
+        </form>
+
+        <section class="orientacoes">
+            <h2>Quer participar do programa?</h2>
+            <p>Se sua empresa não tem parceria com o SENAI, siga essas orientações para conseguir realmente disponibilizar cursos conosco.</p>
+            <a class="btn-pesquisar" href="https://senaies.com.br/wp-content/uploads/2026/11/comunicado-aprendizagem-industrial-2027.1-1.pdf"
+                target="_blank" rel="noopener">Consultar orientações para empresas (PDF) ↗</a>
+            <p class="aviso">Apenas empresas autorizadas pelo SENAI podem ofertar cursos.</p>
+        </section>
+    </main>
+
+    <footer>
+        <img src="assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+</body>
+
+</html>

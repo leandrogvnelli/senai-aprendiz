@@ -1,0 +1,155 @@
+.right .nada,
+.right .nada:hover {
+    background-color: transparent;
+    color: #06204e;
+}
+
+.linha-acoes h1 {
+    margin-bottom: 0;
+}
+
+main p,
+main li {
+    line-height: 1.5;
+}
+
+.menu-curso {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3%;
+    border-bottom: 1px solid #999;
+}
+
+.menu-curso a {
+    background-color: #e0e1e3;
+    color: #222;
+    border: 1px solid #bbb;
+    border-bottom: none;
+    text-decoration: none;
+    padding: 1.4vh 1.5%;
+}
+
+main:not(:has(section:target)) .menu-curso a:first-child,
+main:has(#sobre:target) a[href="#sobre"],
+main:has(#grade:target) a[href="#grade"],
+main:has(#inscricao:target) a[href="#inscricao"],
+.menu-curso a:hover {
+    background-color: #0f357b;
+    border-color: #0f357b;
+    color: white;
+}
+
+section {
+    margin-top: 4vh;
+    scroll-margin-top: calc(6vh + 13vw + 2rem);
+}
+
+#sobre {
+    margin-top: 3vh;
+}
+
+#sobre video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background-color: black;
+}
+
+figcaption {
+    font-size: 17px;
+    margin-top: 0.6vh;
+    color: #555;
+}
+
+.informacoes {
+    list-style: none;
+    margin: 1.5vh 0 2vh;
+}
+
+.informacoes li {
+    padding: 1vh 0;
+    border-bottom: 1px solid #ddd;
+}
+
+#grade th:last-child {
+    width: 28%;
+}
+
+#inscricao h3 {
+    color: #0f357b;
+    margin-top: 3vh;
+}
+
+#inscricao ul {
+    margin: 1.5vh 0 2.5vh 1.3em;
+}
+
+#inscricao li {
+    margin-bottom: 0.6vh;
+}
+
+#popup-prova {
+    width: 32em;
+}
+
+#popup-prova .popup-rodape {
+    row-gap: 1vh;
+}
+
+.instrucao {
+    margin-bottom: 2vh;
+}
+
+.orientacoes {
+    border-top: 4px solid #ea4300;
+    padding-top: 3vh;
+}
+
+.orientacoes a {
+    height: auto;
+    padding: 1.4vh 2%;
+    margin-top: 2vh;
+    color: white;
+    text-decoration: none;
+    white-space: normal;
+}
+
+@media (max-width: 1000px) {
+    #sobre figure {
+        margin-bottom: 3vh;
+    }
+}
+
+@media (max-width: 800px) {
+    .nav-mid {
+        font-size: 16px;
+    }
+
+    .nav-mid img {
+        min-width: 30%;
+    }
+
+    .nav-bar {
+        flex-wrap: wrap;
+        font-size: 16px;
+    }
+
+    .nav-bar .left,
+    .nav-bar .right {
+        width: 100%;
+    }
+
+    .nav-bar a {
+        padding: 1.2vh 2%;
+    }
+
+    .menu-curso a {
+        width: 100%;
+        padding-left: 3%;
+    }
+
+    section {
+        scroll-margin-top: calc(12vh + 18vw + 4rem);
+    }
+}

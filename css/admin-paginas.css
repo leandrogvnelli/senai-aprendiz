@@ -12,7 +12,6 @@ main a {
     color: #173b70;
 }
 
-.admin-navBar,
 .linha-acoes,
 .filtros {
     flex-wrap: wrap;
@@ -64,6 +63,14 @@ main .btn-novoCurso {
     width: 100%;
     overflow-x: auto;
     min-width: 0;
+}
+
+td input[type="checkbox"] {
+    width: 1em;
+    height: 1em;
+    font: inherit;
+    accent-color: #0f357b;
+    cursor: pointer;
 }
 
 td {

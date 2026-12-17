@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento de Sistemas - SENAI Linhares</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/administracao.css">
+    <link rel="stylesheet" href="css/admin-paginas.css">
+    <link rel="stylesheet" href="css/admin-popup.css">
+    <link rel="stylesheet" href="css/curso-empresa.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-mid">
+            <img src="assets/logo-senai.png" alt="logo-senai" style="width: 15%;">
+            <p>| Educação profissional para o seu futuro</p>
+        </div>
+        <div class="nav-bar">
+            <div class="left">
+                <a href="cursos.html" class="clicado">Cursos</a>
+                <a href="cursos-salvos.html">Cursos salvos</a>
+                <a href="meus-dados.html">Meus dados</a>
+            </div>
+            <div class="right">
+                <a href="login.html" class="nada">Gustavo</a>
+                <a href="login.html?tipo=aluno">Sair</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="linha-acoes">
+            <h1>Desenvolvimento de Sistemas</h1>
+            <a href="cursos.html">← Voltar aos cursos</a>
+        </div>
+        <p class="descricao-pagina">Tecnologia da Informação &nbsp; | &nbsp; Aprendizagem Industrial</p>
+
+        <div class="menu-curso">
+            <a href="#sobre">Sobre o curso</a>
+            <a href="#grade">O que vou aprender</a>
+            <a href="#inscricao">Como me inscrever</a>
+        </div>
+
+        <section id="sobre" class="duas-colunas">
+            <figure>
+                <video controls preload="none" poster="assets/desenvolvimento.png" src="assets/senai-video.mp4"></video>
+                <figcaption>Vídeo de apresentação do SENAI</figcaption>
+            </figure>
+            <div>
+                <h2>O que é esse curso?</h2>
+                <p>Você aprende a criar sites e programas, organizar informações em bancos de dados e testar
+                    aplicações. Nas aulas práticas, você trabalha em equipe para desenvolver um projeto do início ao fim.</p>
+                <ul class="informacoes">
+                    <li><b>Modalidade:</b> Presencial</li>
+                    <li><b>Carga horária:</b> 1.200 horas</li>
+                    <li><b>Unidade:</b> SENAI Linhares</li>
+                </ul>
+                <button type="button" class="link-botao">Salvar este curso</button>
+            </div>
+        </section>
+
+        <section id="grade">
+            <h2>O que vou aprender</h2>
+            <div class="tabela-container">
+                <table aria-label="Grade do curso">
+                    <thead>
+                        <tr>
+                            <th>Matéria</th>
+                            <th>Carga horária</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lógica de programação</td>
+                            <td>200 h</td>
+                        </tr>
+                        <tr>
+                            <td>Desenvolvimento web</td>
+                            <td>240 h</td>
+                        </tr>
+                        <tr>
+                            <td>Banco de dados</td>
+                            <td>200 h</td>
+                        </tr>
+                        <tr>
+                            <td>Programação de sistemas</td>
+                            <td>240 h</td>
+                        </tr>
+                        <tr>
+                            <td>Projeto integrador</td>
+                            <td>320 h</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th>Total</th>
+                            <th>1.200 h</th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <section id="inscricao">
+            <h2>Como me inscrever</h2>
+            <div class="tabela-container">
+                <table aria-label="Turma e inscrições">
+                    <thead>
+                        <tr>
+                            <th>Unidade</th>
+                            <th>Turno</th>
+                            <th>Início previsto</th>
+                            <th>Período de inscrição</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SENAI Linhares</td>
+                            <td>Tarde</td>
+                            <td>08/02/2027</td>
+                            <td>01/11/2026 a 15/12/2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="duas-colunas">
+                <div>
+                    <h3>Quem pode participar?</h3>
+                    <ul>
+                        <li>Quem tiver de 16 a 22 anos no início do curso.</li>
+                        <li>Quem estiver cursando ou já tiver concluído o ensino médio.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Empresas que oferecem este curso</h3>
+                    <ul>
+                        <li>Indústria Alfa</li>
+                        <li>WEG</li>
+                        <li>Brametal</li>
+                    </ul>
+                </div>
+            </div>
+            <button type="button" class="btn-novoCurso" data-editar="popup-prova">Se inscrever para a prova</button>
+        </section>
+    </main>
+
+    <footer>
+        <img src="assets/logo-senai-branca.png" alt="logo-senai-branca" style="width: 15%; padding: 1%;">
+        <p style="font-size: 20px; color: white;"><b>Portal de aprendizagem</b> | Projeto Educacional: Leandro
+            Giovanelli, Gabriel Pompermayer, Davi Viçosi, Gustavo Lani & Jamilly.</p>
+    </footer>
+
+    <dialog class="popup" id="popup-prova" aria-labelledby="popup-titulo">
+        <div class="popup-cabecalho">
+            <h2 id="popup-titulo">Inscrição para a prova</h2>
+            <button type="button" class="popup-fechar" data-fechar aria-label="Fechar janela">×</button>
+        </div>
+        <form class="popup-formulario" method="dialog">
+            <div class="popup-conteudo">
+                <p>Desenvolvimento de Sistemas</p>
+                <p class="aviso"><b>Data da prova:</b> 16/01/2027, às 9h</p>
+                <div class="popup-campo popup-inteiro">
+                    <label for="cpf">Informe seu CPF</label>
+                    <input type="text" name="cpf" id="cpf" inputmode="numeric" placeholder="000.000.000-00" autocomplete="off">
+                </div>
+            </div>
+            <div class="popup-rodape">
+                <button type="button" class="popup-salvar">Confirmar inscrição</button>
+                <button type="button" class="popup-cancelar" data-fechar>Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="js/admin-popup.js"></script>
+
+</body>
+
+</html>
